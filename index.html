@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>The Christmas Tree · The Sanctum Space</title>
+  <meta name="claude:search" content="A one-page seasonal offers landing page for a yoga and somatic studio, showing seven chakra-themed offers stacked as a tree with live spots-left badges and buy buttons. Visitors can also send an interest form or message the studio on WhatsApp. Calm cream and sage design with serif headings, a countdown and an English/Spanish toggle.">
+  <meta name="description" content="Seven Christmas offers, one for each chakra. 14–24 December at The Sanctum Space, Marbella.">
+  <meta name="theme-color" content="#f4ece0">
+
+  <!-- Link previews on WhatsApp / Instagram -->
+  <meta property="og:title" content="The Christmas Tree · The Sanctum Space">
+  <meta property="og:description" content="Seven offers, one for each chakra · 14–24 December">
+  <meta property="og:type" content="website">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Mulish:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <div class="lang-toggle" role="group" aria-label="Language">
+    <button type="button" data-lang="en" aria-pressed="true">EN</button>
+    <span aria-hidden="true">/</span>
+    <button type="button" data-lang="es" aria-pressed="false">ES</button>
+  </div>
+
+  <header class="hero">
+    <p class="logo" data-i18n="logo">THE SANCTUM SPACE</p>
+    <h1 data-i18n="title">The Christmas Tree</h1>
+    <p class="subtitle" data-i18n="subtitle">Seven offers, one for each chakra · 14–24 December</p>
+
+    <div class="countdown" id="countdown" aria-live="off">
+      <p class="countdown-label" data-i18n="countdownLabel">The tree closes in</p>
+      <div class="countdown-units">
+        <div><span id="cd-days">--</span><small data-i18n="days">days</small></div>
+        <div><span id="cd-hours">--</span><small data-i18n="hours">hours</small></div>
+        <div><span id="cd-minutes">--</span><small data-i18n="minutes">min</small></div>
+        <div><span id="cd-seconds">--</span><small data-i18n="seconds">sec</small></div>
+      </div>
+    </div>
+    <p class="closed-banner" id="closed-banner" hidden data-i18n="closed">The Christmas Tree has closed – see you on the mat</p>
+  </header>
+
+  <main>
+    <section class="tree-section" aria-labelledby="tree-title">
+      <h2 id="tree-title" class="visually-hidden" data-i18n="title">The Christmas Tree</h2>
+      <p class="tree-intro" data-i18n="treeIntro">From Crown to Root: pick the one that calls you.</p>
+      <div class="tree-star" aria-hidden="true">✦</div>
+      <ol class="tree" id="tree"></ol>
+      <p class="data-status" id="data-status" aria-live="polite"></p>
+    </section>
+
+    <section class="interest" aria-labelledby="form-title">
+      <div class="card form-card">
+        <h2 id="form-title" data-i18n="formTitle">Not sure which one? Tell us what you're looking for.</h2>
+        <p class="muted" data-i18n="formIntro">Leave your details and we'll help you choose.</p>
+
+        <form id="interest-form" novalidate>
+          <fieldset>
+            <legend data-i18n="interestsLegend">I'm interested in</legend>
+            <label class="check"><input type="checkbox" name="interests" value="Yoga classes / membership"> <span data-i18n="interests.yoga">Yoga classes / membership</span></label>
+            <label class="check"><input type="checkbox" name="interests" value="Somatic massage"> <span data-i18n="interests.somatic">Somatic massage</span></label>
+            <label class="check"><input type="checkbox" name="interests" value="A gift for someone"> <span data-i18n="interests.gift">A gift for someone</span></label>
+            <label class="check"><input type="checkbox" name="interests" value="Not sure yet"> <span data-i18n="interests.unsure">Not sure yet</span></label>
+          </fieldset>
+
+          <label class="field">
+            <span data-i18n="nameLabel">First name</span>
+            <input type="text" name="name" autocomplete="given-name" maxlength="80" required>
+          </label>
+
+          <label class="field">
+            <span data-i18n="whatsappLabel">WhatsApp number (with country code)</span>
+            <input type="tel" name="whatsapp" autocomplete="tel" inputmode="tel" maxlength="25" data-i18n-placeholder="whatsappPlaceholder" placeholder="+34 600 000 000" required>
+          </label>
+
+          <label class="field">
+            <span data-i18n="messageLabel">Message (optional)</span>
+            <textarea name="message" rows="3" maxlength="1000"></textarea>
+          </label>
+
+          <!-- Spam trap: real people never see or fill this -->
+          <label class="hp" aria-hidden="true">Website <input type="text" name="website" tabindex="-1" autocomplete="off"></label>
+
+          <label class="check consent">
+            <input type="checkbox" name="consent" required>
+            <span><span data-i18n="consentText">I agree that The Sanctum Space contacts me about my request via WhatsApp or email.</span>
+              <a id="privacy-link" href="privacy.html" target="_blank" rel="noopener" data-i18n="privacyLink">Privacy policy</a></span>
+          </label>
+
+          <p class="form-error" id="form-error" role="alert" hidden></p>
+          <button type="submit" class="btn btn-primary" id="submit-btn" data-i18n="submit">Send</button>
+        </form>
+
+        <p class="thank-you" id="thank-you" hidden data-i18n="thankYou">Thank you! Sarah or Eudo will message you soon 🤍</p>
+      </div>
+
+      <p class="or" data-i18n="or">or</p>
+      <a class="btn btn-whatsapp" id="whatsapp-btn" href="#" target="_blank" rel="noopener">
+        <svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2Zm0 18.2a8.2 8.2 0 0 1-4.2-1.2l-.3-.2-3 .8.8-2.9-.2-.3A8.2 8.2 0 1 1 12 20.2Zm4.5-6.1c-.2-.1-1.5-.7-1.7-.8-.2-.1-.4-.1-.6.1l-.8 1c-.1.2-.3.2-.5.1a6.7 6.7 0 0 1-3.3-2.9c-.2-.4.3-.4.8-1.3.1-.2 0-.3 0-.4l-.8-1.8c-.2-.5-.4-.4-.6-.4h-.5a1 1 0 0 0-.7.3 3 3 0 0 0-.9 2.2 5.2 5.2 0 0 0 1.1 2.7 11.9 11.9 0 0 0 4.6 4c1.7.7 2.3.8 3.2.7.5-.1 1.5-.6 1.7-1.2.2-.6.2-1.1.2-1.2-.1-.1-.2-.2-.5-.3Z"/></svg>
+        <span data-i18n="whatsappButton">Message us on WhatsApp</span>
+      </a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <p class="logo small" data-i18n="logo">THE SANCTUM SPACE</p>
+    <p data-i18n="address">Aloha Pueblo, Nueva Andalucía, Marbella</p>
+    <p><a id="instagram-link" href="https://instagram.com/thesanctum.space" target="_blank" rel="noopener">@thesanctum.space</a></p>
+    <p class="muted" data-i18n="vat">All prices in € incl. VAT</p>
+  </footer>
+
+  <script src="config.js"></script>
+  <script src="translations.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
