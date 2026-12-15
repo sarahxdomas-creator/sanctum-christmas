@@ -5,7 +5,7 @@ You do this once. Afterwards the page reads the spots from the sheet and saves f
 ## 1. Prepare the sheet
 
 1. Open your Google Sheet (or create one at sheets.google.com).
-2. Make a tab called exactly **Christmas Tree** (capital C and T, one space).
+2. Make a tab called exactly **Landing page** (capital L, small p, one space).
 3. In row 1 put these headers, one per column, starting in A1:
 
    | Chakra | Offer | Available | Sold | Left | Final deal price | Notes |

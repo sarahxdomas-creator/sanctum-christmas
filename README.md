@@ -5,7 +5,7 @@ Live address (once connected): https://christmas.thesanctum.space
 
 ## For the team: when you sell a spot
 
-1. Open the Google Sheet → tab **Christmas Tree**.
+1. Open the Google Sheet → tab **Landing page**.
 2. Find the offer's row and add 1 to the **Sold** number (e.g. 2 → 3).
 3. That's it. **Left** recalculates by itself, and the page shows the new number **within about 1–2 minutes** (the sheet is cached for 60 seconds and the page checks every 60 seconds; someone switching back to the page gets a fresh check straight away).
 

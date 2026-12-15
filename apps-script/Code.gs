@@ -2,14 +2,14 @@
  * THE SANCTUM SPACE · Christmas Tree — Google Apps Script
  *
  * Paste this whole file into Extensions → Apps Script of the Google Sheet
- * that has the "Christmas Tree" tab. Setup steps: docs/SETUP-GOOGLE-SHEET.md
+ * that has the "Landing page" tab. Setup steps: docs/SETUP-GOOGLE-SHEET.md
  *
  *  GET  → returns the offers as JSON (cached for 60 seconds)
  *  POST → saves an interest-form submission to the "Leads" tab and emails the team
  */
 
 var SETTINGS = {
-  OFFERS_TAB: 'Christmas Tree',
+  OFFERS_TAB: 'Landing page',
   LEADS_TAB: 'Leads',
   TEAM_EMAIL: 'team@thesanctum.space',
   CACHE_SECONDS: 60
