@@ -2,19 +2,15 @@
 
 Render publishes the site from a GitHub repository. Every time a file changes in the repository, Render updates the site on its own (usually within a minute).
 
-## 1. Put the files on GitHub
+## 1. The files on GitHub
 
-1. Sign in at github.com (create a free account if needed).
-2. Click **+ → New repository**. Name: `christmas-landing`. Private is fine. Click **Create repository**.
-3. On the empty repository page, click **uploading an existing file**.
-4. Drag in **all** the site files and folders: `index.html`, `styles.css`, `app.js`, `config.js`, `translations.js`, `privacy.html`, the `data` folder, the `apps-script` folder, the `docs` folder and `README.md`.
-5. Click **Commit changes**.
+The site lives in the private repository **sarahxdomas-creator/sanctum-christmas** (https://github.com/sarahxdomas-creator/sanctum-christmas). Render publishes from there.
 
 ## 2. Create the static site on Render
 
 1. Sign in at dashboard.render.com (you can sign in with GitHub).
 2. Click **+ New → Static Site**.
-3. Connect your GitHub account if asked, and pick the `christmas-landing` repository.
+3. Connect your GitHub account if asked, and pick the `sanctum-christmas` repository.
 4. Fill in:
    - Name: `sanctum-christmas`
    - Branch: `main`
