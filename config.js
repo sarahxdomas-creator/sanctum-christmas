@@ -8,7 +8,7 @@ window.SANCTUM_CONFIG = {
 
   // 1) Google Apps Script web app URL (ends with /exec).
   //    Leave it empty ('') to use only the fallback numbers in data/offers-fallback.json.
-  APPS_SCRIPT_URL: '',
+  APPS_SCRIPT_URL: 'https://script.google.com/macros/s/AKfycbymYhah8RanPC2Uzrmtk9gIv5iMBLorsW_mQv2988msvRMq3dSVMBj48wSZyFU1CvB9ag/exec',
 
   // 2) Where the page looks for the fallback numbers if the sheet can't be reached.
   FALLBACK_JSON_URL: 'data/offers-fallback.json',
