@@ -35,49 +35,49 @@ window.SANCTUM_CONFIG = {
       sheetName: 'Crown',
       color: '#c9b8dd',
       gift: false,
-      buyUrl: 'https://clients.mindbodyonline.com/classic/ws?studioid=5754236&stype=40&prodId=100'
+      buyUrl: 'https://go.mindbodyonline.com/book/app/pricing/bus_11kYeoZpRhenq1PEKg/cntr_11kYeoZpRhenpVtj5x?mbo_src=contracts-page'
     },
     {
       id: 'thirdEye',
       sheetName: 'Third Eye',
       color: '#6b5a9e',
       gift: false,
-      buyUrl: 'https://clients.mindbodyonline.com/classic/ws?studioid=5754236&stype=40&prodId=101'
+      buyUrl: 'https://go.mindbodyonline.com/book/app/pricing/bus_11kYeoZpRhenq1PEKg/cntr_11kYeoZpRhenpVtj6y?mbo_src=contracts-page'
     },
     {
       id: 'throat',
       sheetName: 'Throat',
       color: '#4f86b0',
       gift: false,
-      buyUrl: 'https://clients.mindbodyonline.com/classic/ws?studioid=5754236&stype=41&sTG=23&prodId=100081'
+      buyUrl: 'https://go.mindbodyonline.com/book/app/pricing/bus_11kYeoZpRhenq1PEKg/po_11kYeoZpRhenpWQStY?mbo_src=po-mgmt-copy-link'
     },
     {
       id: 'heart',
       sheetName: 'Heart',
       color: '#6f9a6a',
       gift: true,
-      buyUrl: 'https://clients.mindbodyonline.com/classic/ws?studioid=5754236&stype=41&sTG=3&prodId=100181'
+      buyUrl: 'https://go.mindbodyonline.com/book/app/pricing/bus_11kYeoZpRhenq1PEKg/po_11kYeoZpRhenpWQUcE?mbo_src=po-mgmt-copy-link'
     },
     {
       id: 'solarPlexus',
       sheetName: 'Solar Plexus',
       color: '#e0b443',
       gift: false,
-      buyUrl: 'https://clients.mindbodyonline.com/classic/ws?studioid=5754236&stype=40&prodId=103'
+      buyUrl: 'https://go.mindbodyonline.com/book/app/pricing/bus_11kYeoZpRhenq1PEKg/cntr_11kYeoZpRhenpVtj8_?mbo_src=contracts-page'
     },
     {
       id: 'sacral',
       sheetName: 'Sacral',
       color: '#dd8440',
       gift: true,
-      buyUrl: 'https://clients.mindbodyonline.com/classic/ws?studioid=5754236&stype=42&prodId=100183'
+      buyUrl: 'https://clients.mindbodyonline.com/classic/ws?studioid=5754236&stype=42&sLoc=0&giftCardID=100183'
     },
     {
       id: 'root',
       sheetName: 'Root',
       color: '#b5453c',
       gift: true,
-      buyUrl: 'https://clients.mindbodyonline.com/classic/ws?studioid=5754236&stype=41&sTG=23&prodId=100099'
+      buyUrl: 'https://go.mindbodyonline.com/book/app/pricing/bus_11kYeoZpRhenq1PEKg/po_11kYeoZpRhenpWQTCr?mbo_src=po-mgmt-copy-link'
     }
   ]
 };
