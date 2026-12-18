@@ -115,6 +115,17 @@ a { color: var(--sage-dark); }
 .offer-pay dd { font-weight: 700; }
 .offer-note { font-size: 14px; color: var(--text-2); margin-top: 10px; }
 
+.offer-details { margin-top: 12px; border-top: 1px solid #eee6da; padding-top: 10px; }
+.offer-details summary {
+  cursor: pointer; font-size: 14px; font-weight: 600; color: var(--sage-dark);
+  list-style: none; display: inline-flex; align-items: center; gap: 6px; min-height: 32px;
+}
+.offer-details summary::-webkit-details-marker { display: none; }
+.offer-details summary::after { content: '+'; font-size: 18px; line-height: 1; }
+.offer-details[open] summary::after { content: '–'; }
+.offer-details ul { margin: 6px 0 0; padding-left: 18px; font-size: 15px; color: var(--text-2); }
+.offer-details li + li { margin-top: 4px; }
+
 .offer-foot { display: flex; align-items: center; justify-content: space-between; gap: 12px; margin-top: 16px; }
 .gift-tag {
   font-size: 12px; color: var(--sage-dark); border: 1px solid rgba(124, 130, 104, 0.5);

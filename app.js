@@ -112,6 +112,17 @@
       card.appendChild(dl);
       if (copy.note) card.appendChild(el('p', 'offer-note', copy.note));
 
+      // Expandable "More details" bullets (translations.js → details)
+      var details = t('details.' + offer.id);
+      if (Array.isArray(details) && details.length) {
+        var box = el('details', 'offer-details');
+        box.appendChild(el('summary', '', t('moreDetails')));
+        var ul = el('ul');
+        details.forEach(function (line) { ul.appendChild(el('li', '', line)); });
+        box.appendChild(ul);
+        card.appendChild(box);
+      }
+
       // Foot: gift tag + buy button
       var foot = el('div', 'offer-foot');
       if (offer.gift) foot.appendChild(el('span', 'gift-tag', '🎁 ' + t('giftTag')));

@@ -40,6 +40,43 @@ window.SANCTUM_TRANSLATIONS = {
       root:        { name: 'Root',         get: '5+1 classes for someone new to the studio', pay: '€49',                               note: 'Valid for 14 days from the first class. One per person.' }
     },
 
+    moreDetails: 'More details',
+    // Bullet points shown under "More details" on each card
+    details: {
+      crown: [
+        'Founding membership at The Sanctum Space.',
+        'Your first month is free, so you can settle in.',
+        'Make yoga part of your life, and feel more flexible and healthier.'
+      ],
+      thirdEye: [
+        'Founding membership at The Sanctum Space.',
+        'Your first month is free, so you can settle in.',
+        'Make yoga part of your life, and feel more flexible and healthier.'
+      ],
+      throat: [
+        'Stock up: 50 classes to use over 12 months, valid for all our classes.',
+        'Use them however you like: all in one month, or about 4 a month for a steadier rhythm.'
+      ],
+      heart: [
+        'For anyone who has already tried Eudo\'s somatic massage and wants to go deeper.',
+        'Release emotional overload and help calm your nervous system.',
+        'For when you feel the call to go a little beyond the muscle.'
+      ],
+      solarPlexus: [
+        '4 classes a month for 3 months.',
+        '1 somatic massage to use any time within those 3 months.',
+        'Months 2 and 3 are €50 each, for your 4 classes a month.'
+      ],
+      sacral: [
+        'A €100 voucher for The Sanctum Space to give to a loved one: a friend, family, anyone you think should start with yoga.',
+        'Plus €20 credit added to your own account.'
+      ],
+      root: [
+        'Two weeks to take your time and get to know our teachers and all our classes.',
+        'A lovely gift for someone new to yoga or to the studio.'
+      ]
+    },
+
     formTitle: 'Not sure which one? Tell us what you\'re looking for.',
     formIntro: 'Leave your details and we\'ll help you choose.',
     interestsLegend: 'I\'m interested in',
@@ -104,6 +141,42 @@ window.SANCTUM_TRANSLATIONS = {
       solarPlexus: { name: 'Plexo Solar',  get: 'Membresía de 3 meses · 4 clases al mes + 1 sesión somática', pay: '170 € el primer mes, después 50 € al mes', note: '' },
       sacral:      { name: 'Sacro',        get: 'Una tarjeta regalo de 100 € para alguien especial, más 20 € de crédito para ti', pay: '100 €', note: '' },
       root:        { name: 'Raíz',         get: '5+1 clases para alguien nuevo en el estudio', pay: '49 €',                                 note: 'Válido 14 días desde la primera clase. Una por persona.' }
+    },
+
+    moreDetails: 'Más detalles',
+    details: {
+      crown: [
+        'Membresía fundadora de The Sanctum Space.',
+        'El primer mes es gratis, para que te instales con calma.',
+        'Haz del yoga parte de tu vida y siéntete más flexible y más sano/a.'
+      ],
+      thirdEye: [
+        'Membresía fundadora de The Sanctum Space.',
+        'El primer mes es gratis, para que te instales con calma.',
+        'Haz del yoga parte de tu vida y siéntete más flexible y más sano/a.'
+      ],
+      throat: [
+        'Haz acopio: 50 clases para usar en 12 meses, válidas para todas nuestras clases.',
+        'Úsalas como quieras: todas en un mes o unas 4 al mes para un ritmo más constante.'
+      ],
+      heart: [
+        'Para quien ya ha probado el masaje somático de Eudo y quiere ir más allá.',
+        'Libera la sobrecarga emocional y ayuda a calmar tu sistema nervioso.',
+        'Para cuando sientes la llamada de ir un poco más allá del músculo.'
+      ],
+      solarPlexus: [
+        '4 clases al mes durante 3 meses.',
+        '1 masaje somático para usar cuando quieras dentro de esos 3 meses.',
+        'El 2.º y el 3.er mes pagas 50 € cada uno por tus 4 clases al mes.'
+      ],
+      sacral: [
+        'Una tarjeta de 100 € para The Sanctum Space para regalar a quien quieras: amigos, familia, cualquiera que creas que debería empezar con el yoga.',
+        'Además, recibes 20 € de crédito en tu propia cuenta.'
+      ],
+      root: [
+        'Dos semanas para conocer con calma a nuestros profesores y todas nuestras clases.',
+        'Un regalo precioso para alguien nuevo en el yoga o en el estudio.'
+      ]
     },
 
     formTitle: '¿No sabes cuál elegir? Cuéntanos qué buscas.',
