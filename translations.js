@@ -40,40 +40,64 @@ window.SANCTUM_TRANSLATIONS = {
       root:        { name: 'Root',         get: '5+1 classes for someone new to the studio', pay: '€49',                               note: 'Valid for 14 days from the first class. One per person.' }
     },
 
-    moreDetails: 'More details',
-    // Bullet points shown under "More details" on each card
+    moreDetails: "What's included",
+    // Shared "Good to know" block above the offers: [bold label, text]
+    goodToKnowTitle: "Good to know",
+    goodToKnow: [
+      ["Classes:", "all group classes on our schedule, in the studio and live online, for all levels: Hatha, Vinyasa, Yin, Restorative, Ashtanga, Yoga Sculpt, Aerial and more."],
+      ["Memberships include Aerial:", "up to 1 Aerial class for every 4 classes in your plan."],
+      ["Booking:", "after you buy, book your classes in the Mindbody app or on our website. Classes are subject to availability, so book early. Need help? Message us and we'll book them for you."],
+      ["Start:", "memberships start on your first visit, or on 5 January at the latest."],
+      ["Sharing:", "memberships and class packs are personal and can't be transferred. Heart, Sacral and Root can be bought as gifts."]
+    ],
+    // "What's included" bullets on each card
     details: {
       crown: [
-        'Founding membership at The Sanctum Space.',
-        'Your first month is free, so you can settle in.',
-        'Make yoga part of your life, and feel more flexible and healthier.'
+        "12 group classes every month for 12 months. First month free, then €109 a month (11 payments).",
+        "Unused classes carry over to the next month.",
+        "Pause: freeze up to 3 months a year, the first 8 weeks free (at least 14 days at a time).",
+        "After 12 months it renews for another 12 months at the same price, unless you cancel in writing at least 30 days before the end date.",
+        "All 12-month perks: book 10 days before everyone else, a guest pass every month, 1 free late cancel a month, 10% off workshops and massages, and give 5 of your classes to a friend."
       ],
       thirdEye: [
-        'Founding membership at The Sanctum Space.',
-        'Your first month is free, so you can settle in.',
-        'Make yoga part of your life, and feel more flexible and healthier.'
+        "8 group classes every month (twice a week) for 12 months. First month free, then €89 a month (11 payments).",
+        "Unused classes carry over to the next month.",
+        "Pause: freeze up to 3 months a year, the first 8 weeks free (at least 14 days at a time).",
+        "After 12 months it renews for another 12 months at the same price, unless you cancel in writing at least 30 days before the end date.",
+        "All 12-month perks: book 10 days before everyone else, a guest pass every month, 1 free late cancel a month, 10% off workshops and massages, and give 5 of your classes to a friend."
       ],
       throat: [
-        'Stock up: 50 classes to use over 12 months, valid for all our classes.',
-        'Use them however you like: all in one month, or about 4 a month for a steadier rhythm.'
+        "50 group classes to use within 12 months, starting from your first visit.",
+        "That's €12.98 per class, with no monthly payments and no renewal.",
+        "Use it for any group class on our schedule, in the studio or live online.",
+        "The pack is personal and can't be shared or transferred."
       ],
       heart: [
-        'For anyone who has already tried Eudo\'s somatic massage and wants to go deeper.',
-        'Release emotional overload and help calm your nervous system.',
-        'For when you feel the call to go a little beyond the muscle.'
+        "Three 90-minute somatic bodywork sessions with Eudo (€111 per session).",
+        "A slow, hands-on session that combines touch, breath and awareness to release tension the body holds on to.",
+        "For anyone carrying stress or tension, or who simply needs deep rest. A lovely gift too.",
+        "Book your sessions in the Mindbody app, on our website, or with Eudo by WhatsApp: +34 623 473 368.",
+        "Valid until 31 March 2027."
       ],
       solarPlexus: [
-        '4 classes a month for 3 months.',
-        '1 somatic massage to use any time within those 3 months.',
-        'Months 2 and 3 are €50 each, for your 4 classes a month.'
+        "4 group classes a month for 3 months, plus one 90-minute somatic session with Eudo.",
+        "€170 the first month (includes your somatic session), then €50 for months 2 and 3: €270 in total.",
+        "Unused classes carry over to the next month.",
+        "Ends automatically after 3 months, with no renewal. Want to keep going? We'll help you choose the right membership.",
+        "3-month perks: a guest pass for a friend, extra classes at your member price, and a freeze of up to 4 weeks (€20 a month)."
       ],
       sacral: [
-        'A €100 voucher for The Sanctum Space to give to a loved one: a friend, family, anyone you think should start with yoga.',
-        'Plus €20 credit added to your own account.'
+        "A €100 voucher to spend on anything at The Sanctum Space: classes, class passes, memberships and somatic sessions (not valid for workshops).",
+        "Valid for 12 months from the day you buy it.",
+        "You get €20 studio credit for yourself, added to your account within 2 days.",
+        "Your receipt shows the gift card number. Pass it on, or ask us for a printed card."
       ],
       root: [
-        'Two weeks to take your time and get to know our teachers and all our classes.',
-        'A lovely gift for someone new to yoga or to the studio.'
+        "6 group classes (5 + 1 free) for €49, about €8 per class.",
+        "Valid for 14 days from the first class.",
+        "Any group class on our schedule counts, in the studio or live online.",
+        "\"New\" means they've never taken a class at The Sanctum before. One per person.",
+        "Buy it for yourself, or as a gift for a friend."
       ]
     },
 
@@ -143,39 +167,62 @@ window.SANCTUM_TRANSLATIONS = {
       root:        { name: 'Raíz',         get: '5+1 clases para alguien nuevo en el estudio', pay: '49 €',                                 note: 'Válido 14 días desde la primera clase. Una por persona.' }
     },
 
-    moreDetails: 'Más detalles',
+    moreDetails: "Qué incluye",
+    goodToKnowTitle: "Información útil",
+    goodToKnow: [
+      ["Clases:", "todas las clases grupales de nuestro horario, en el estudio y en directo online, para todos los niveles: Hatha, Vinyasa, Yin, Restaurativo, Ashtanga, Yoga Sculpt, Aéreo y más."],
+      ["Las membresías incluyen Aéreo:", "hasta 1 clase de Aéreo por cada 4 clases de tu plan."],
+      ["Reservas:", "después de comprar, reserva tus clases en la app de Mindbody o en nuestra web. Las clases están sujetas a disponibilidad, así que reserva con antelación. ¿Necesitas ayuda? Escríbenos y te las reservamos."],
+      ["Inicio:", "las membresías empiezan en tu primera visita o, como muy tarde, el 5 de enero."],
+      ["Compartir:", "las membresías y los bonos de clases son personales e intransferibles. Corazón, Sacro y Raíz se pueden comprar para regalar."]
+    ],
     details: {
       crown: [
-        'Membresía fundadora de The Sanctum Space.',
-        'El primer mes es gratis, para que te instales con calma.',
-        'Haz del yoga parte de tu vida y siéntete más flexible y más sano/a.'
+        "12 clases grupales cada mes durante 12 meses. Primer mes gratis, después 109 € al mes (11 pagos).",
+        "Las clases que no uses pasan al mes siguiente.",
+        "Pausa: congela hasta 3 meses al año, las primeras 8 semanas gratis (mínimo 14 días cada vez).",
+        "A los 12 meses se renueva por otros 12 meses al mismo precio, salvo que la canceles por escrito al menos 30 días antes de la fecha de fin.",
+        "Todas las ventajas de 12 meses: reserva 10 días antes que nadie, un pase de invitado cada mes, 1 cancelación tardía gratis al mes, 10 % de descuento en talleres y masajes, y regala 5 de tus clases a un amigo o amiga."
       ],
       thirdEye: [
-        'Membresía fundadora de The Sanctum Space.',
-        'El primer mes es gratis, para que te instales con calma.',
-        'Haz del yoga parte de tu vida y siéntete más flexible y más sano/a.'
+        "8 clases grupales cada mes (dos por semana) durante 12 meses. Primer mes gratis, después 89 € al mes (11 pagos).",
+        "Las clases que no uses pasan al mes siguiente.",
+        "Pausa: congela hasta 3 meses al año, las primeras 8 semanas gratis (mínimo 14 días cada vez).",
+        "A los 12 meses se renueva por otros 12 meses al mismo precio, salvo que la canceles por escrito al menos 30 días antes de la fecha de fin.",
+        "Todas las ventajas de 12 meses: reserva 10 días antes que nadie, un pase de invitado cada mes, 1 cancelación tardía gratis al mes, 10 % de descuento en talleres y masajes, y regala 5 de tus clases a un amigo o amiga."
       ],
       throat: [
-        'Haz acopio: 50 clases para usar en 12 meses, válidas para todas nuestras clases.',
-        'Úsalas como quieras: todas en un mes o unas 4 al mes para un ritmo más constante.'
+        "50 clases grupales para usar en 12 meses, a partir de tu primera visita.",
+        "Son 12,98 € por clase, sin pagos mensuales y sin renovación.",
+        "Úsalo en cualquier clase grupal de nuestro horario, en el estudio o en directo online.",
+        "El bono es personal y no se puede compartir ni transferir."
       ],
       heart: [
-        'Para quien ya ha probado el masaje somático de Eudo y quiere ir más allá.',
-        'Libera la sobrecarga emocional y ayuda a calmar tu sistema nervioso.',
-        'Para cuando sientes la llamada de ir un poco más allá del músculo.'
+        "Tres sesiones de trabajo corporal somático de 90 minutos con Eudo (111 € por sesión).",
+        "Una sesión lenta y manual que combina tacto, respiración y consciencia para liberar la tensión que el cuerpo retiene.",
+        "Para quien carga con estrés o tensión, o simplemente necesita un descanso profundo. También es un regalo precioso.",
+        "Reserva tus sesiones en la app de Mindbody, en nuestra web o con Eudo por WhatsApp: +34 623 473 368.",
+        "Válido hasta el 31 de marzo de 2027."
       ],
       solarPlexus: [
-        '4 clases al mes durante 3 meses.',
-        '1 masaje somático para usar cuando quieras dentro de esos 3 meses.',
-        'El 2.º y el 3.er mes pagas 50 € cada uno por tus 4 clases al mes.'
+        "4 clases grupales al mes durante 3 meses, más una sesión somática de 90 minutos con Eudo.",
+        "170 € el primer mes (incluye tu sesión somática), después 50 € el 2.º y el 3.er mes: 270 € en total.",
+        "Las clases que no uses pasan al mes siguiente.",
+        "Termina automáticamente a los 3 meses, sin renovación. ¿Quieres seguir? Te ayudamos a elegir la membresía adecuada.",
+        "Ventajas de 3 meses: un pase de invitado para un amigo o amiga, clases extra a tu precio de socio y una pausa de hasta 4 semanas (20 € al mes)."
       ],
       sacral: [
-        'Una tarjeta de 100 € para The Sanctum Space para regalar a quien quieras: amigos, familia, cualquiera que creas que debería empezar con el yoga.',
-        'Además, recibes 20 € de crédito en tu propia cuenta.'
+        "Una tarjeta regalo de 100 € para usar en lo que quieras en The Sanctum Space: clases, bonos, membresías y sesiones somáticas (no válida para talleres).",
+        "Válida 12 meses desde el día de la compra.",
+        "Recibes 20 € de crédito en el estudio para ti, en tu cuenta en un plazo de 2 días.",
+        "En tu recibo aparece el número de la tarjeta regalo. Pásalo a quien quieras o pídenos una tarjeta impresa."
       ],
       root: [
-        'Dos semanas para conocer con calma a nuestros profesores y todas nuestras clases.',
-        'Un regalo precioso para alguien nuevo en el yoga o en el estudio.'
+        "6 clases grupales (5 + 1 gratis) por 49 €, unos 8 € por clase.",
+        "Válido 14 días desde la primera clase.",
+        "Cuenta cualquier clase grupal de nuestro horario, en el estudio o en directo online.",
+        "«Nuevo» significa que nunca ha hecho una clase en The Sanctum. Uno por persona.",
+        "Cómpralo para ti o para regalar a un amigo o amiga."
       ]
     },
 

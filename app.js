@@ -54,8 +54,21 @@
       b.setAttribute('aria-pressed', String(b.getAttribute('data-lang') === lang));
     });
     document.getElementById('whatsapp-btn').href = whatsappUrl(t('whatsappPrefill'));
+    renderGoodToKnow();
     renderTree();
     renderStatus();
+  }
+
+  function renderGoodToKnow() {
+    var list = document.getElementById('good-to-know');
+    if (!list) return;
+    list.innerHTML = '';
+    (t('goodToKnow') || []).forEach(function (item) {
+      var li = el('li');
+      li.appendChild(el('strong', '', item[0]));
+      li.appendChild(document.createTextNode(' ' + item[1]));
+      list.appendChild(li);
+    });
   }
 
   function whatsappUrl(text) {
