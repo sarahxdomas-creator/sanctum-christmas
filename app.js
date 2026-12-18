@@ -86,6 +86,9 @@
 
   function renderTree() {
     var list = document.getElementById('tree');
+    // remember which "What's included" toggles are open, so the refresh doesn't close them
+    var openIds = {};
+    list.querySelectorAll('.offer-details[open]').forEach(function (d) { openIds[d.parentNode.id] = true; });
     list.innerHTML = '';
 
     CFG.OFFERS.forEach(function (offer) {
@@ -129,6 +132,7 @@
       var details = t('details.' + offer.id);
       if (Array.isArray(details) && details.length) {
         var box = el('details', 'offer-details');
+        if (openIds['offer-' + offer.id]) box.open = true;
         box.appendChild(el('summary', '', t('moreDetails')));
         var ul = el('ul');
         details.forEach(function (line) { ul.appendChild(el('li', '', line)); });

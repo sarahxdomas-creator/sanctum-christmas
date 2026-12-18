@@ -54,20 +54,21 @@ window.SANCTUM_TRANSLATIONS = {
       crown: [
         "12 group classes every month for 12 months. First month free, then €109 a month (11 payments).",
         "Unused classes carry over to the next month.",
-        "Pause: freeze up to 3 months a year, the first 8 weeks free (at least 14 days at a time).",
         "After 12 months it renews for another 12 months at the same price, unless you cancel in writing at least 30 days before the end date.",
-        "All 12-month perks: book 10 days before everyone else, a guest pass every month, 1 free late cancel a month, 10% off workshops and massages, and give 5 of your classes to a friend."
+        "All 12-month perks: book 10 days before everyone else, a guest pass every month, 1 free late cancel a month, 10% off workshops and massages, and give 5 of your classes to a friend.",
+        "Pause: freeze up to 3 months a year, the first 8 weeks free (at least 14 days at a time)."
       ],
       thirdEye: [
         "8 group classes every month (twice a week) for 12 months. First month free, then €89 a month (11 payments).",
         "Unused classes carry over to the next month.",
-        "Pause: freeze up to 3 months a year, the first 8 weeks free (at least 14 days at a time).",
         "After 12 months it renews for another 12 months at the same price, unless you cancel in writing at least 30 days before the end date.",
-        "All 12-month perks: book 10 days before everyone else, a guest pass every month, 1 free late cancel a month, 10% off workshops and massages, and give 5 of your classes to a friend."
+        "All 12-month perks: book 10 days before everyone else, a guest pass every month, 1 free late cancel a month, 10% off workshops and massages, and give 5 of your classes to a friend.",
+        "Pause: freeze up to 3 months a year, the first 8 weeks free (at least 14 days at a time)."
       ],
       throat: [
         "50 group classes to use within 12 months, starting from your first visit.",
         "That's €12.98 per class, with no monthly payments and no renewal.",
+        "Compared to 10-class packs, it's like getting 10 classes for free.",
         "Use it for any group class on our schedule, in the studio or live online.",
         "The pack is personal and can't be shared or transferred."
       ],
@@ -89,14 +90,16 @@ window.SANCTUM_TRANSLATIONS = {
         "A €100 voucher to spend on anything at The Sanctum Space: classes, class passes, memberships and somatic sessions (not valid for workshops).",
         "Valid for 12 months from the day you buy it.",
         "You get €20 studio credit for yourself, added to your account within 2 days.",
-        "Your receipt shows the gift card number. Pass it on, or ask us for a printed card."
+        "Your receipt shows the gift card number.",
+        "We have printed vouchers at the studio, so it looks lovely when you give it to a friend. Just ask at the studio."
       ],
       root: [
         "6 group classes (5 + 1 free) for €49, about €8 per class.",
         "Valid for 14 days from the first class.",
         "Any group class on our schedule counts, in the studio or live online.",
         "\"New\" means they've never taken a class at The Sanctum before. One per person.",
-        "Buy it for yourself, or as a gift for a friend."
+        "Buy it for yourself, or as a gift for a friend.",
+        "We have printed vouchers at the studio, so it looks lovely when you give it to a friend. Just ask at the studio."
       ]
     },
 
@@ -178,20 +181,21 @@ window.SANCTUM_TRANSLATIONS = {
       crown: [
         "12 clases grupales cada mes durante 12 meses. Primer mes gratis, después 109 € al mes (11 pagos).",
         "Las clases que no uses pasan al mes siguiente.",
-        "Pausa: congela hasta 3 meses al año, las primeras 8 semanas gratis (mínimo 14 días cada vez).",
         "A los 12 meses se renueva por otros 12 meses al mismo precio, salvo que la canceles por escrito al menos 30 días antes de la fecha de fin.",
-        "Todas las ventajas de 12 meses: reserva 10 días antes que nadie, un pase de invitado cada mes, 1 cancelación tardía gratis al mes, 10 % de descuento en talleres y masajes, y regala 5 de tus clases a un amigo o amiga."
+        "Todas las ventajas de 12 meses: reserva 10 días antes que nadie, un pase de invitado cada mes, 1 cancelación tardía gratis al mes, 10 % de descuento en talleres y masajes, y regala 5 de tus clases a un amigo o amiga.",
+        "Pausa: congela hasta 3 meses al año, las primeras 8 semanas gratis (mínimo 14 días cada vez)."
       ],
       thirdEye: [
         "8 clases grupales cada mes (dos por semana) durante 12 meses. Primer mes gratis, después 89 € al mes (11 pagos).",
         "Las clases que no uses pasan al mes siguiente.",
-        "Pausa: congela hasta 3 meses al año, las primeras 8 semanas gratis (mínimo 14 días cada vez).",
         "A los 12 meses se renueva por otros 12 meses al mismo precio, salvo que la canceles por escrito al menos 30 días antes de la fecha de fin.",
-        "Todas las ventajas de 12 meses: reserva 10 días antes que nadie, un pase de invitado cada mes, 1 cancelación tardía gratis al mes, 10 % de descuento en talleres y masajes, y regala 5 de tus clases a un amigo o amiga."
+        "Todas las ventajas de 12 meses: reserva 10 días antes que nadie, un pase de invitado cada mes, 1 cancelación tardía gratis al mes, 10 % de descuento en talleres y masajes, y regala 5 de tus clases a un amigo o amiga.",
+        "Pausa: congela hasta 3 meses al año, las primeras 8 semanas gratis (mínimo 14 días cada vez)."
       ],
       throat: [
         "50 clases grupales para usar en 12 meses, a partir de tu primera visita.",
         "Son 12,98 € por clase, sin pagos mensuales y sin renovación.",
+        "Comparado con los bonos de 10 clases, es como tener 10 clases gratis.",
         "Úsalo en cualquier clase grupal de nuestro horario, en el estudio o en directo online.",
         "El bono es personal y no se puede compartir ni transferir."
       ],
@@ -213,14 +217,16 @@ window.SANCTUM_TRANSLATIONS = {
         "Una tarjeta regalo de 100 € para usar en lo que quieras en The Sanctum Space: clases, bonos, membresías y sesiones somáticas (no válida para talleres).",
         "Válida 12 meses desde el día de la compra.",
         "Recibes 20 € de crédito en el estudio para ti, en tu cuenta en un plazo de 2 días.",
-        "En tu recibo aparece el número de la tarjeta regalo. Pásalo a quien quieras o pídenos una tarjeta impresa."
+        "En tu recibo aparece el número de la tarjeta regalo.",
+        "Tenemos vales impresos en el estudio, para que quede precioso cuando se lo regales a alguien. Solo tienes que pedirlo en el estudio."
       ],
       root: [
         "6 clases grupales (5 + 1 gratis) por 49 €, unos 8 € por clase.",
         "Válido 14 días desde la primera clase.",
         "Cuenta cualquier clase grupal de nuestro horario, en el estudio o en directo online.",
         "«Nuevo» significa que nunca ha hecho una clase en The Sanctum. Uno por persona.",
-        "Cómpralo para ti o para regalar a un amigo o amiga."
+        "Cómpralo para ti o para regalar a un amigo o amiga.",
+        "Tenemos vales impresos en el estudio, para que quede precioso cuando se lo regales a alguien. Solo tienes que pedirlo en el estudio."
       ]
     },
 
