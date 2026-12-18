@@ -44,9 +44,8 @@ window.SANCTUM_TRANSLATIONS = {
     // Shared "Good to know" block above the offers: [bold label, text]
     goodToKnowTitle: "Good to know",
     goodToKnow: [
-      ["Classes:", "all group classes on our schedule, in the studio and live online, for all levels: Hatha, Vinyasa, Yin, Restorative, Ashtanga, Yoga Sculpt, Aerial and more."],
-      ["Memberships include Aerial:", "up to 1 Aerial class for every 4 classes in your plan."],
-      ["Booking:", "after you buy, book your classes in the Mindbody app or on our website. Classes are subject to availability, so book early. Need help? Message us and we'll book them for you."],
+      ["Classes:", "all group classes on our schedule, in the studio and live online, for all levels: Hatha, Vinyasa, Yin, Restorative, Ashtanga, Yoga Sculpt and more."],
+      ["Booking:", "it works best in the Mindbody app, so download it first. Need help? Message us and we'll book your classes for you, or guide you through installing the app and booking your first class."],
       ["Start:", "memberships start on your first visit, or on 5 January at the latest."],
       ["Sharing:", "memberships and class packs are personal and can't be transferred. Heart, Sacral and Root can be bought as gifts."]
     ],
@@ -170,9 +169,8 @@ window.SANCTUM_TRANSLATIONS = {
     moreDetails: "Qué incluye",
     goodToKnowTitle: "Información útil",
     goodToKnow: [
-      ["Clases:", "todas las clases grupales de nuestro horario, en el estudio y en directo online, para todos los niveles: Hatha, Vinyasa, Yin, Restaurativo, Ashtanga, Yoga Sculpt, Aéreo y más."],
-      ["Las membresías incluyen Aéreo:", "hasta 1 clase de Aéreo por cada 4 clases de tu plan."],
-      ["Reservas:", "después de comprar, reserva tus clases en la app de Mindbody o en nuestra web. Las clases están sujetas a disponibilidad, así que reserva con antelación. ¿Necesitas ayuda? Escríbenos y te las reservamos."],
+      ["Clases:", "todas las clases grupales de nuestro horario, en el estudio y en directo online, para todos los niveles: Hatha, Vinyasa, Yin, Restaurativo, Ashtanga, Yoga Sculpt y más."],
+      ["Reservas:", "funciona mejor con la app de Mindbody, así que descárgala primero. ¿Necesitas ayuda? Escríbenos y te reservamos las clases, o te guiamos para instalar la app y reservar tu primera clase."],
       ["Inicio:", "las membresías empiezan en tu primera visita o, como muy tarde, el 5 de enero."],
       ["Compartir:", "las membresías y los bonos de clases son personales e intransferibles. Corazón, Sacro y Raíz se pueden comprar para regalar."]
     ],
